@@ -1,0 +1,6 @@
+{
+  "name": "PIBMarket",
+  "description": "Connect. Shop. Grow. Exclusive campus marketplace ecosystem for the PIB College community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PIBMarket</string>
+    <string name="tagline">Connect. Shop. Grow.</string>
+    <string name="hero_title">Your Campus Marketplace</string>
+    <string name="hero_cta">Explore Now</string>
+    <string name="special_deals_title">Campus Flash Deals</string>
+    <string name="special_deals_subtitle">Save up to 35% on student-made treats &amp; services</string>
+    <string name="special_deals_cta">Check Deals</string>
+    <string name="security_headline">Transaksi aman dan terpercaya</string>
+    <string name="security_subtext">Didukung oleh komunitas PIB</string>
+    <string name="place_order">Place Order</string>
+    <string name="ai_requires_firebase">AI features require Firebase. Sample preview shown below.</string>
+</resources>
